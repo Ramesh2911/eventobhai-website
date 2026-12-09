@@ -8,6 +8,11 @@ const api = new URL(API_HOST);
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: false,
+  experimental: {
+    // Hostinger shared hosting blocks loopback TCP between user processes;
+    // run Turbopack loader workers as threads instead of child processes.
+    turbopackPluginRuntimeStrategy: 'workerThreads',
+  },
   images: {
     remotePatterns: [
       {
