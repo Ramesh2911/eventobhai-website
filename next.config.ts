@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
     // Hostinger shared hosting blocks loopback TCP between user processes;
     // run Turbopack loader workers as threads instead of child processes.
     turbopackPluginRuntimeStrategy: 'workerThreads',
+    // Hostinger blocks fork() with EAGAIN inside Next's build worker, so the
+    // default CLI-based tsc spawn cannot work; use the in-process TS API.
+    useTypeScriptCli: false,
   },
   images: {
     remotePatterns: [
