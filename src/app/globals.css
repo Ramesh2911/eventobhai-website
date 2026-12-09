@@ -1,26 +1,241 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary: #1b5e20;
+  --color-primary-dark: #0d3d14;
+  --color-primary-light: #2e7d32;
+  --color-accent: #f57c00;
+  --color-accent-light: #ffb74d;
+  --color-surface: #ffffff;
+  --color-bg: #fafaf7;
+  --color-ink: #1a1a1a;
+  --color-muted: #6b7280;
+  --color-chip: #e8f5e9;
+  --color-line: #e5eae3;
+  --font-display: var(--font-inter), system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+}
+
+@layer utilities {
+  .container-eb {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  .btn-primary {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl bg-primary px-6 py-3 text-sm font-bold text-white shadow-md transition hover:bg-primary-light hover:shadow-lg active:scale-[0.98];
+  }
+  .btn-accent {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl bg-accent px-6 py-3 text-sm font-bold text-white shadow-md transition hover:opacity-90 active:scale-[0.98];
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-primary bg-transparent px-6 py-3 text-sm font-bold text-primary transition hover:bg-chip active:scale-[0.98];
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-surface p-5 shadow-sm transition duration-300 hover:shadow-md;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full bg-chip px-3 py-1 text-xs font-bold text-primary;
+  }
+
+  /* ===== Premium shine sweep on buttons ===== */
+  .btn-accent::after,
+  .btn-primary::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -80%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.55s ease;
+  }
+  .btn-accent:hover::after,
+  .btn-primary:hover::after {
+    left: 130%;
+  }
+
+  /* ===== Gradient text ===== */
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent-light via-accent to-orange-600 bg-clip-text text-transparent;
+  }
+
+  /* ===== Glass card ===== */
+  .glass {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  /* ===== Animated section heading underline ===== */
+  .heading-underline {
+    @apply relative pb-3;
+  }
+  .heading-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--color-accent), var(--color-accent-light));
+    transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+  }
+  .heading-underline.is-visible::after {
+    width: 64px;
+  }
+
+  /* ===== Scroll reveal base ===== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== Entrance (hero load) ===== */
+  .enter-up {
+    opacity: 0;
+    transform: translateY(26px);
+    animation: fadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: var(--enter-delay, 0ms);
+  }
+
+  /* ===== Floating cards ===== */
+  .float-slow {
+    animation: floatY 5.5s ease-in-out infinite;
+    animation-delay: var(--float-delay, 0s);
+  }
+
+  /* ===== Marquee ===== */
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 28s linear infinite;
+  }
+  .marquee-wrap:hover .marquee-track {
+    animation-play-state: paused;
+  }
+
+  /* ===== Glow blobs ===== */
+  .glow-blob {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(70px);
+    opacity: 0.45;
+    pointer-events: none;
+    animation: blobFloat 12s ease-in-out infinite alternate;
+  }
+
+  /* ===== Category icon bounce ===== */
+  .cat-emoji {
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .group:hover .cat-emoji {
+    transform: scale(1.15) rotate(-8deg);
+  }
+
+  /* ===== Arrow slide ===== */
+  .arrow-slide {
+    display: inline-block;
+    transition: transform 0.25s ease;
+  }
+  .group:hover .arrow-slide,
+  a:hover .arrow-slide,
+  .btn-accent:hover .arrow-slide {
+    transform: translateX(5px);
+  }
+
+  /* ===== Card lift ===== */
+  .lift-hover {
+    transition:
+      transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.35s ease;
+  }
+  .lift-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px -12px rgba(13, 61, 20, 0.25);
+  }
+}
+
+/* ===== Keyframes ===== */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes blobFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(40px, -30px) scale(1.12);
+  }
+}
+
+@keyframes pulseSoft {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(245, 124, 0, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(245, 124, 0, 0);
+  }
+}
+
+.pulse-soft {
+  animation: pulseSoft 2.6s ease-in-out infinite;
+}
+
+/* ===== Reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .enter-up,
+  .float-slow,
+  .marquee-track,
+  .glow-blob,
+  .pulse-soft {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }

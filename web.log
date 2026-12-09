@@ -1,0 +1,340 @@
+
+> website@0.1.0 dev
+> next dev -p 3001
+
+▲ Next.js 16.5.0 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://172.26.64.1:3001
+✓ Ready in 3.2s
+✓ Running next.config.ts took 7.3s
+
+○ Compiling / ...
+ GET / 200 in 5.1s (next.js: 1641ms, application-code: 3.4s)
+○ Compiling /categories ...
+ GET /categories 200 in 497ms (next.js: 45ms, application-code: 452ms)
+ GET /products 200 in 1795ms (next.js: 85ms, application-code: 1710ms)
+ GET /about-us 200 in 3.3s (next.js: 43ms, generate-params: 2.6s, application-code: 630ms)
+ GET /terms 200 in 924ms (next.js: 7ms, generate-params: 47ms, application-code: 869ms)
+ GET /sitemap.xml 200 in 607ms (next.js: 359ms, application-code: 248ms)
+ GET /robots.txt 200 in 189ms (next.js: 168ms, application-code: 21ms)
+ GET /nonexistent-page-xyz 404 in 766ms (next.js: 4ms, generate-params: 41ms, application-code: 721ms)
+ GET / 200 in 806ms (next.js: 15ms, application-code: 790ms)
+ GET / 200 in 2.3s (next.js: 113ms, application-code: 2.1s)
+ GET / 200 in 5.8s (next.js: 128ms, application-code: 5.6s)
+ GET /categories 200 in 1096ms (next.js: 303ms, application-code: 793ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+✓ Compiled in 791ms
+ GET /categories 200 in 469ms (next.js: 85ms, application-code: 385ms)
+✓ Compiled in 1238ms
+✓ Compiled in 138ms
+ GET /categories 200 in 466ms (next.js: 28ms, application-code: 438ms)
+ GET /categories 200 in 187ms (next.js: 5ms, application-code: 182ms)
+ GET /categories 200 in 347ms (next.js: 27ms, application-code: 320ms)
+✓ Compiled in 140ms
+ GET /categories 200 in 182ms (next.js: 9ms, application-code: 173ms)
+✓ Compiled in 113ms
+ GET /categories 200 in 175ms (next.js: 5ms, application-code: 171ms)
+✓ Compiled in 112ms
+ GET /categories 200 in 194ms (next.js: 6ms, application-code: 188ms)
+✓ Compiled in 179ms
+ GET /categories 200 in 155ms (next.js: 4ms, application-code: 151ms)
+ GET / 200 in 983ms (next.js: 30ms, application-code: 953ms)
+ GET /about-us 200 in 382ms (next.js: 9ms, generate-params: 30ms, application-code: 343ms)
+ GET / 200 in 353ms (next.js: 3ms, application-code: 349ms)
+ GET / 200 in 676ms (next.js: 3ms, application-code: 673ms)
+ GET /categories 200 in 1031ms (next.js: 9ms, application-code: 1022ms)
+ GET / 200 in 475ms (next.js: 12ms, application-code: 462ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET / 200 in 1910ms (next.js: 4ms, application-code: 1907ms)
+✓ Compiled in 501ms
+ GET / 200 in 809ms (next.js: 17ms, application-code: 792ms)
+✓ Compiled in 68ms
+ GET / 200 in 628ms (next.js: 6ms, application-code: 622ms)
+ GET / 200 in 607ms (next.js: 4ms, application-code: 603ms)
+ GET / 200 in 1214ms (next.js: 5ms, application-code: 1209ms)
+✓ Compiled in 310ms
+ GET / 200 in 729ms (next.js: 19ms, application-code: 711ms)
+✓ Compiled in 153ms
+ GET / 200 in 373ms (next.js: 6ms, application-code: 367ms)
+✓ Compiled in 273ms
+ GET / 200 in 2.7s (next.js: 18ms, application-code: 2.7s)
+ GET / 200 in 1483ms (next.js: 45ms, application-code: 1438ms)
+ GET / 200 in 1148ms (next.js: 11ms, application-code: 1138ms)
+✓ Compiled in 546ms
+✓ Compiled in 807ms
+ GET / 200 in 602ms (next.js: 35ms, application-code: 567ms)
+✓ Compiled in 214ms
+ GET / 200 in 307ms (next.js: 7ms, application-code: 300ms)
+ GET / 200 in 993ms (next.js: 3ms, application-code: 990ms)
+ GET / 200 in 10.5s (next.js: 70ms, application-code: 10.5s)
+ GET / 200 in 26.1s (next.js: 19ms, application-code: 26.0s)
+✓ Compiled in 216ms
+ GET / 200 in 451ms (next.js: 8ms, application-code: 443ms)
+✓ Compiled in 130ms
+ GET / 200 in 514ms (next.js: 4ms, application-code: 510ms)
+✓ Compiled in 109ms
+ GET / 200 in 540ms (next.js: 4ms, application-code: 536ms)
+ GET / 200 in 995ms (next.js: 4ms, application-code: 991ms)
+ GET / 200 in 582ms (next.js: 4ms, application-code: 578ms)
+ GET / 200 in 12.9s (next.js: 255ms, application-code: 12.7s)
+ GET /about-us 200 in 7.0s (next.js: 397ms, generate-params: 1080ms, application-code: 5.5s)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+✓ Compiled in 656ms
+ GET /about-us 200 in 627ms (next.js: 61ms, application-code: 566ms)
+ GET /about-us 200 in 353ms (next.js: 8ms, application-code: 346ms)
+ GET /about-us 200 in 444ms (next.js: 3ms, application-code: 440ms)
+ GET /about-us 200 in 546ms (next.js: 9ms, application-code: 538ms)
+ GET /about-us 200 in 295ms (next.js: 4ms, application-code: 291ms)
+ GET /about-us 200 in 326ms (next.js: 2ms, application-code: 324ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET /categories 200 in 997ms (next.js: 30ms, application-code: 967ms)
+✓ Compiled in 659ms
+ GET /categories 200 in 247ms (next.js: 13ms, application-code: 234ms)
+ GET /categories 200 in 430ms (next.js: 3ms, application-code: 427ms)
+ GET /categories 200 in 341ms (next.js: 4ms, application-code: 337ms)
+○ Compiling /categories/[slug] ...
+ GET /categories/vegetables 200 in 9.3s (next.js: 6.1s, application-code: 3.1s)
+ GET /products 200 in 4.0s (next.js: 136ms, application-code: 3.8s)
+✓ Compiled in 1201ms
+ GET /products 200 in 1290ms (next.js: 218ms, application-code: 1071ms)
+✓ Compiled in 257ms
+ GET /products 200 in 2.6s (next.js: 39ms, application-code: 2.5s)
+ GET /products 200 in 2.5s (next.js: 6ms, application-code: 2.5s)
+ GET /products?search=milk&sort=price_asc 200 in 995ms (next.js: 10ms, application-code: 985ms)
+ GET /contact-us 200 in 832ms (next.js: 19ms, generate-params: 67ms, application-code: 746ms)
+✓ Compiled in 527ms
+✓ Compiled in 348ms
+ GET /contact-us 200 in 641ms (next.js: 70ms, application-code: 572ms)
+ GET /contact-us 200 in 342ms (next.js: 6ms, application-code: 336ms)
+ GET /contact-us 200 in 327ms (next.js: 3ms, application-code: 324ms)
+ GET /contact-us 200 in 595ms (next.js: 6ms, application-code: 589ms)
+ GET /contact-us 200 in 326ms (next.js: 4ms, application-code: 321ms)
+✓ Compiled in 560ms
+ GET /contact-us 200 in 310ms (next.js: 43ms, application-code: 267ms)
+✓ Compiled in 476ms
+ GET /contact-us 200 in 220ms (next.js: 23ms, application-code: 198ms)
+✓ Compiled in 71ms
+ GET /contact-us 200 in 212ms (next.js: 5ms, application-code: 207ms)
+✓ Compiled in 235ms
+ GET /contact-us 200 in 159ms (next.js: 9ms, application-code: 149ms)
+✓ Compiled in 358ms
+ GET /contact-us 200 in 328ms (next.js: 5ms, application-code: 323ms)
+✓ Compiled in 87ms
+ GET /contact-us 200 in 127ms (next.js: 4ms, application-code: 123ms)
+✓ Compiled in 161ms
+ GET /contact-us 200 in 246ms (next.js: 6ms, application-code: 240ms)
+✓ Compiled in 68ms
+ GET /contact-us 200 in 147ms (next.js: 4ms, application-code: 143ms)
+✓ Compiled in 70ms
+ GET /contact-us 200 in 158ms (next.js: 5ms, application-code: 153ms)
+✓ Compiled in 202ms
+ GET /contact-us 200 in 140ms (next.js: 3ms, application-code: 136ms)
+✓ Compiled in 79ms
+ GET /contact-us 200 in 171ms (next.js: 3ms, application-code: 167ms)
+✓ Compiled in 135ms
+ GET /contact-us 200 in 190ms (next.js: 4ms, application-code: 185ms)
+✓ Compiled in 156ms
+ GET /contact-us 200 in 175ms (next.js: 5ms, application-code: 169ms)
+✓ Compiled in 72ms
+ GET /contact-us 200 in 197ms (next.js: 5ms, application-code: 192ms)
+✓ Compiled in 105ms
+ GET /contact-us 200 in 198ms (next.js: 4ms, application-code: 193ms)
+✓ Compiled in 62ms
+✓ Compiled in 212ms
+✓ Compiled in 117ms
+✓ Compiled in 117ms
+ GET /contact-us 200 in 292ms (next.js: 6ms, application-code: 286ms)
+✓ Compiled in 72ms
+ GET /contact-us 200 in 259ms (next.js: 4ms, application-code: 254ms)
+✓ Compiled in 230ms
+ GET /contact-us 200 in 411ms (next.js: 8ms, application-code: 403ms)
+✓ Compiled in 178ms
+ GET /contact-us 200 in 240ms (next.js: 4ms, application-code: 236ms)
+✓ Compiled in 94ms
+ GET /contact-us 200 in 207ms (next.js: 5ms, application-code: 202ms)
+✓ Compiled in 152ms
+ GET /contact-us 200 in 236ms (next.js: 3ms, application-code: 233ms)
+✓ Compiled in 68ms
+ GET /contact-us 200 in 170ms (next.js: 4ms, application-code: 166ms)
+✓ Compiled in 112ms
+ GET /contact-us 200 in 198ms (next.js: 4ms, application-code: 195ms)
+✓ Compiled in 137ms
+ GET /contact-us 200 in 187ms (next.js: 3ms, application-code: 183ms)
+✓ Compiled in 327ms
+ GET /contact-us 200 in 256ms (next.js: 4ms, application-code: 252ms)
+✓ Compiled in 215ms
+ GET /contact-us 200 in 185ms (next.js: 4ms, application-code: 181ms)
+✓ Compiled in 99ms
+ GET /contact-us 200 in 154ms (next.js: 3ms, application-code: 151ms)
+✓ Compiled in 78ms
+ GET /contact-us 200 in 306ms (next.js: 4ms, application-code: 302ms)
+✓ Compiled in 59ms
+ GET /contact-us 200 in 152ms (next.js: 3ms, application-code: 149ms)
+✓ Compiled in 87ms
+ GET /contact-us 200 in 136ms (next.js: 4ms, application-code: 133ms)
+✓ Compiled in 99ms
+ GET /contact-us 200 in 146ms (next.js: 4ms, application-code: 142ms)
+✓ Compiled in 122ms
+ GET /contact-us 200 in 193ms (next.js: 6ms, application-code: 187ms)
+✓ Compiled in 81ms
+ GET /contact-us 200 in 168ms (next.js: 4ms, application-code: 164ms)
+✓ Compiled in 99ms
+ GET /contact-us 200 in 163ms (next.js: 4ms, application-code: 159ms)
+✓ Compiled in 75ms
+ GET /contact-us 200 in 243ms (next.js: 4ms, application-code: 239ms)
+✓ Compiled in 83ms
+ GET /contact-us 200 in 250ms (next.js: 2ms, application-code: 248ms)
+✓ Compiled in 90ms
+ GET /contact-us 200 in 178ms (next.js: 4ms, application-code: 174ms)
+✓ Compiled in 148ms
+ GET /contact-us 200 in 177ms (next.js: 4ms, application-code: 173ms)
+✓ Compiled in 153ms
+ GET /contact-us 200 in 141ms (next.js: 4ms, application-code: 138ms)
+✓ Compiled in 136ms
+ GET /contact-us 200 in 248ms (next.js: 5ms, application-code: 243ms)
+✓ Compiled in 110ms
+ GET /contact-us 200 in 163ms (next.js: 4ms, application-code: 160ms)
+✓ Compiled in 83ms
+ GET /contact-us 200 in 156ms (next.js: 4ms, application-code: 152ms)
+✓ Compiled in 277ms
+ GET /contact-us 200 in 256ms (next.js: 7ms, application-code: 249ms)
+✓ Compiled in 93ms
+ GET /contact-us 200 in 175ms (next.js: 4ms, application-code: 171ms)
+✓ Compiled in 75ms
+ GET /contact-us 200 in 322ms (next.js: 4ms, application-code: 318ms)
+✓ Compiled in 155ms
+ GET /contact-us 200 in 197ms (next.js: 3ms, application-code: 195ms)
+✓ Compiled in 219ms
+ GET /contact-us 200 in 173ms (next.js: 5ms, application-code: 168ms)
+✓ Compiled in 102ms
+ GET /contact-us 200 in 155ms (next.js: 7ms, application-code: 148ms)
+✓ Compiled in 136ms
+ GET /contact-us 200 in 243ms (next.js: 6ms, application-code: 237ms)
+✓ Compiled in 78ms
+ GET /contact-us 200 in 198ms (next.js: 3ms, application-code: 195ms)
+✓ Compiled in 141ms
+✓ Compiled in 136ms
+✓ Compiled in 227ms
+ GET /contact-us 200 in 303ms (next.js: 6ms, application-code: 297ms)
+✓ Compiled in 221ms
+ GET /contact-us 200 in 282ms (next.js: 8ms, application-code: 274ms)
+✓ Compiled in 91ms
+ GET /contact-us 200 in 159ms (next.js: 2ms, application-code: 157ms)
+✓ Compiled in 158ms
+ GET /contact-us 200 in 245ms (next.js: 3ms, application-code: 242ms)
+✓ Compiled in 138ms
+ GET /contact-us 200 in 246ms (next.js: 6ms, application-code: 240ms)
+✓ Compiled in 168ms
+ GET /contact-us 200 in 126ms (next.js: 4ms, application-code: 122ms)
+✓ Compiled in 129ms
+ GET /contact-us 200 in 140ms (next.js: 3ms, application-code: 137ms)
+✓ Compiled in 131ms
+ GET /contact-us 200 in 180ms (next.js: 5ms, application-code: 175ms)
+✓ Compiled in 127ms
+ GET /contact-us 200 in 167ms (next.js: 4ms, application-code: 163ms)
+✓ Compiled in 145ms
+ GET /contact-us 200 in 341ms (next.js: 4ms, application-code: 337ms)
+✓ Compiled in 70ms
+ GET /contact-us 200 in 179ms (next.js: 6ms, application-code: 174ms)
+✓ Compiled in 93ms
+ GET /contact-us 200 in 220ms (next.js: 3ms, application-code: 217ms)
+✓ Compiled in 86ms
+ GET /contact-us 200 in 241ms (next.js: 4ms, application-code: 237ms)
+✓ Compiled in 88ms
+ GET /contact-us 200 in 183ms (next.js: 4ms, application-code: 180ms)
+ GET / 200 in 8.6s (next.js: 81ms, application-code: 8.5s)
+ GET /contact-us 200 in 664ms (next.js: 6ms, application-code: 658ms)
+ GET /products 200 in 1185ms (next.js: 7ms, application-code: 1178ms)
+ GET /categories 200 in 376ms (next.js: 7ms, application-code: 369ms)
+ GET /about-us 200 in 889ms (next.js: 10ms, application-code: 879ms)
+ GET /products 200 in 1099ms (next.js: 3ms, application-code: 1097ms)
+ GET /contact-us 200 in 310ms (next.js: 3ms, application-code: 307ms)
+ GET /contact-us 200 in 973ms (next.js: 3ms, application-code: 970ms)
+ GET / 200 in 3.4s (next.js: 52ms, application-code: 3.4s)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET /privacy-policy 200 in 1397ms (next.js: 19ms, generate-params: 133ms, application-code: 1245ms)
+ GET /faqs 200 in 702ms (next.js: 6ms, generate-params: 51ms, application-code: 645ms)
+✓ Compiled in 3.2s
+ GET /faqs 200 in 1940ms (next.js: 41ms, generate-params: 33ms, application-code: 1865ms)
+ GET /faqs 200 in 224ms (next.js: 6ms, generate-params: 0.1ms, application-code: 218ms)
+✓ Compiled in 817ms
+ GET /faqs 200 in 516ms (next.js: 14ms, generate-params: 30ms, application-code: 473ms)
+ GET /faqs 200 in 191ms (next.js: 4ms, generate-params: 0.2ms, application-code: 187ms)
+✓ Compiled in 489ms
+✓ Compiled in 651ms
+ GET /faqs 200 in 594ms (next.js: 32ms, application-code: 562ms)
+ GET /faqs 200 in 658ms (next.js: 4ms, application-code: 654ms)
+ GET /faqs 200 in 821ms (next.js: 6ms, application-code: 815ms)
+ GET /faqs 200 in 459ms (next.js: 3ms, application-code: 455ms)
+✓ Compiled in 155ms
+ GET /faqs 200 in 527ms (next.js: 5ms, application-code: 521ms)
+ GET /terms 200 in 484ms (next.js: 31ms, application-code: 453ms)
+ GET /privacy-policy 200 in 426ms (next.js: 30ms, application-code: 396ms)
+ GET /faqs 200 in 265ms (next.js: 2ms, application-code: 262ms)
+ GET /faqs 200 in 329ms (next.js: 2ms, application-code: 327ms)
+ GET /terms 200 in 383ms (next.js: 2ms, application-code: 381ms)
+ GET /privacy-policy 200 in 378ms (next.js: 2ms, application-code: 376ms)
+ GET /faqs 200 in 302ms (next.js: 3ms, application-code: 299ms)
+ GET /terms 200 in 485ms (next.js: 3ms, application-code: 483ms)
+ GET /terms 200 in 438ms (next.js: 12ms, application-code: 426ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+✓ Compiled in 468ms
+✓ Compiled in 137ms
+ GET /terms 200 in 384ms (next.js: 5ms, application-code: 379ms)
+ GET /faqs 200 in 277ms (next.js: 7ms, application-code: 270ms)
+ GET /terms 200 in 1036ms (next.js: 5ms, application-code: 1030ms)
+ GET /faqs 200 in 233ms (next.js: 5ms, application-code: 228ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET / 200 in 1337ms (next.js: 10ms, application-code: 1326ms)
+✓ Compiled in 4.2s
+ GET / 200 in 4.7s (next.js: 110ms, application-code: 4.5s)
+ GET / 200 in 1950ms (next.js: 26ms, application-code: 1924ms)
+ GET / 200 in 841ms (next.js: 9ms, application-code: 832ms)
+✓ Compiled in 471ms
+✓ Compiled in 1916ms
+ GET / 200 in 442ms (next.js: 15ms, application-code: 427ms)
+✓ Compiled in 274ms
+ GET / 200 in 375ms (next.js: 3ms, application-code: 372ms)
+✓ Compiled in 76ms
+ GET / 200 in 442ms (next.js: 5ms, application-code: 437ms)
+ GET / 200 in 1136ms (next.js: 3ms, application-code: 1133ms)
+ GET /terms 200 in 333ms (next.js: 20ms, application-code: 313ms)
+ GET /privacy-policy 200 in 269ms (next.js: 16ms, application-code: 253ms)
+ GET /faqs 200 in 201ms (next.js: 33ms, application-code: 168ms)
+ GET / 200 in 519ms (next.js: 2ms, application-code: 517ms)
+ GET / 200 in 436ms (next.js: 3ms, application-code: 433ms)
+ GET /favicon.ico 404 in 498ms (next.js: 47ms, generate-params: 29ms, application-code: 422ms)
+ GET / 200 in 21.6s (next.js: 152ms, application-code: 21.5s)
+○ Compiling /products ...
+ GET /products 200 in 15.5s (next.js: 1582ms, application-code: 14.0s)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+○ Compiling /products/[slug] ...
+ GET /products/toor-dal 200 in 14.3s (next.js: 9.8s, application-code: 4.5s)
+✓ Compiled in 1158ms
+ GET /products/toor-dal 200 in 700ms (next.js: 82ms, application-code: 618ms)
+ GET /products/fresh-milk 200 in 2.2s (next.js: 19ms, application-code: 2.2s)
+ GET /faqs 200 in 249ms (next.js: 9ms, application-code: 240ms)
+ GET / 200 in 2.8s (next.js: 7ms, application-code: 2.8s)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.5.0 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://172.26.64.1:3001
+✓ Ready in 2.5s
+✓ Running next.config.ts took 448ms
+
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.5.0 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://172.26.64.1:3001
+✓ Ready in 2.2s
+✓ Running next.config.ts took 215ms
+
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.5.0 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://172.26.64.1:3001
+✓ Ready in 2.6s
+✓ Running next.config.ts took 211ms
+
+ GET / 200 in 3.0s (next.js: 609ms, application-code: 2.4s)
+ GET / 200 in 6.1s (next.js: 63ms, application-code: 6.0s)
