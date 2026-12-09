@@ -20,6 +20,10 @@ const nextConfig: NextConfig = {
     webpackBuildWorker: false,
     // One static-generation worker keeps the account under its thread cap.
     cpus: 1,
+    // Host is overcommitted (vm.overcommit_memory=0, Committed_AS over the
+    // limit); new processes abort at boot. Run the static worker as a thread
+    // so it reuses this process's already-loaded native modules.
+    workerThreads: true,
   },
   images: {
     remotePatterns: [
