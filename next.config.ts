@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
     // Shared hosting caps this account at ~118 threads; the build workers
     // exhaust it before rayon can start, so compile in-process instead.
     webpackBuildWorker: false,
+    // One static-generation worker keeps the account under its thread cap.
+    cpus: 1,
   },
   images: {
     remotePatterns: [
