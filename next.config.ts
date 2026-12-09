@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
     // Hostinger blocks fork() with EAGAIN inside Next's build worker, so the
     // default CLI-based tsc spawn cannot work; use the in-process TS API.
     useTypeScriptCli: false,
+    // Shared hosting caps this account at ~118 threads; the build workers
+    // exhaust it before rayon can start, so compile in-process instead.
+    webpackBuildWorker: false,
   },
   images: {
     remotePatterns: [
